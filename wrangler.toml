@@ -1,0 +1,12 @@
+name = "glm-free-api-worker"
+main = "src/index.ts"
+compatibility_date = "2024-05-12"
+
+# SIGN_SECRET 和 ADMIN_KEY 请使用 Cloudflare Secrets 或容器环境变量配置，不要写入仓库。
+
+# KV Namespace 绑定，用于存储 api_key -> refresh_token 映射
+# 首次部署前需执行：npx wrangler kv:namespace create "GLM_TOKENS"
+# 然后将输出的 id 填入下方
+[[kv_namespaces]]
+binding = "GLM_TOKENS"
+id = ""  # <-- 替换为你创建 KV 后得到的 id

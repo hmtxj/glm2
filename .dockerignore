@@ -1,0 +1,12 @@
+/node_modules/
+/data/
+/dist/
+/.wrangler/
+*.log
+.env
+.env.local
+.env.production
+.dev.vars
+.git/
+README.md
+LICENSE
